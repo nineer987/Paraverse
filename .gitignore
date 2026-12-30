@@ -1,0 +1,30 @@
+# Godot 4+ specific ignores
+.godot/
+*.translation
+
+# Mono / .NET / C# specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Build & export outputs
+build/
+export/
+*.exe
+*.pck
+
+# External raw asset packs & machine-local tool overrides
+assets/packs/
+tools/local.env.ps1
+
+# Python & misc
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp

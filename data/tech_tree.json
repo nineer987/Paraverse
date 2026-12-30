@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "0.1.0",
+  "technologies": [
+    {
+      "id": "tech_mil_cruiser_hull",
+      "name": "巡洋舰船体工程",
+      "branch": "Military",
+      "tier": 1,
+      "researchCost": 180,
+      "prerequisites": [],
+      "description": "解锁中型船坞与巡洋舰（苍盾级、耀斑级）基础建造权限。",
+      "unlockShipIds": ["ship_cruiser_aegis", "ship_cruiser_solaris"],
+      "unlockBuildingIds": ["bld_medium_shipyard"]
+    },
+    {
+      "id": "tech_mil_strike_craft",
+      "name": "舰载机协同战术",
+      "branch": "Military",
+      "tier": 2,
+      "researchCost": 320,
+      "prerequisites": ["tech_mil_cruiser_hull"],
+      "description": "解锁针锋级制空战机与黄蜂级护航艇生产线。",
+      "unlockShipIds": ["ship_fighter_dart", "ship_corvette_hornet"],
+      "unlockBuildingIds": []
+    },
+    {
+      "id": "tech_mil_capital_ships",
+      "name": "超主力舰龙骨架构",
+      "branch": "Military",
+      "tier": 3,
+      "researchCost": 680,
+      "prerequisites": ["tech_mil_cruiser_hull", "tech_mil_strike_craft"],
+      "description": "解锁超主力船坞，允许建造统御级战列巡洋舰与侧维方舟级航母。",
+      "unlockShipIds": ["ship_bc_sovereign", "ship_carrier_ark"],
+      "unlockBuildingIds": ["bld_capital_shipyard"]
+    },
+    {
+      "id": "tech_ind_mining_platform",
+      "name": "轨道采矿平台",
+      "branch": "Industry",
+      "tier": 1,
+      "researchCost": 140,
+      "prerequisites": [],
+      "description": "允许工程舰在矿带修建自动采矿平台，采矿效率提升 35% 并锁定矿区控制权。",
+      "unlockShipIds": [],
+      "unlockBuildingIds": ["bld_mining_platform"]
+    },
+    {
+      "id": "tech_ind_planet_spec",
+      "name": "行星轨道专精开发",
+      "branch": "Industry",
+      "tier": 2,
+      "researchCost": 300,
+      "prerequisites": ["tech_ind_mining_platform"],
+      "description": "解锁星球前线干船坞与高效晶体萃取设施，支持前线快速补兵。",
+      "unlockShipIds": [],
+      "unlockBuildingIds": ["bld_planet_drydock", "bld_planet_crystal_refinery"]
+    },
+    {
+      "id": "tech_prop_warp_beacon",
+      "name": "星系内曲率信标网",
+      "branch": "Propulsion",
+      "tier": 1,
+      "researchCost": 150,
+      "prerequisites": [],
+      "description": "前哨站与侦察舰可部署曲率信标，允许主力舰队在星系内高速曲率空降增援。",
+      "unlockShipIds": [],
+      "unlockBuildingIds": ["bld_warp_outpost"]
+    },
+    {
+      "id": "tech_prop_hyperlane_drive",
+      "name": "跨星系超空间航道引擎",
+      "branch": "Propulsion",
+      "tier": 2,
+      "researchCost": 280,
+      "prerequisites": ["tech_prop_warp_beacon"],
+      "description": "解锁全舰队沿超空间航道跃迁至邻近星系，开启星域扩张与远征。",
+      "unlockShipIds": [],
+      "unlockBuildingIds": ["bld_starbase_hub"]
+    }
+  ]
+}

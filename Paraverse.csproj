@@ -1,0 +1,20 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Paraverse</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="src\Paraverse.Sim\**" />
+    <Compile Remove="tests\**" />
+    <EmbeddedResource Remove="src\Paraverse.Sim\**" />
+    <EmbeddedResource Remove="tests\**" />
+    <None Remove="src\Paraverse.Sim\**" />
+    <None Remove="tests\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="src\Paraverse.Sim\Paraverse.Sim.csproj" />
+  </ItemGroup>
+</Project>

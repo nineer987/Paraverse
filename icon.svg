@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#13294b"/>
+      <stop offset="65%" stop-color="#071124"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="star" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="44" fill="url(#bg)"/>
+  <ellipse cx="128" cy="128" rx="94" ry="38" transform="rotate(-24 128 128)" fill="none" stroke="url(#ring)" stroke-width="5" opacity="0.85"/>
+  <ellipse cx="128" cy="128" rx="74" ry="26" transform="rotate(28 128 128)" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.65"/>
+  <circle cx="128" cy="128" r="34" fill="url(#star)"/>
+  <circle cx="128" cy="128" r="14" fill="#e0f2fe"/>
+  <polygon points="184,78 206,68 194,90 190,82" fill="#38bdf8"/>
+  <circle cx="66" cy="158" r="6" fill="#a78bfa"/>
+  <circle cx="194" cy="166" r="4" fill="#67e8f9"/>
+</svg>

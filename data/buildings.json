@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "0.1.0",
+  "buildings": [
+    {
+      "id": "bld_small_shipyard",
+      "name": "小型护卫/驱逐船坞",
+      "placement": "StationZone",
+      "buildTimeSec": 12.0,
+      "cost": { "metal": 200, "crystal": 40, "deuterium": 0 },
+      "unlockedByDefault": true,
+      "description": "母星空间站核心船坞，支持建造工程舰、护卫舰与驱逐舰。"
+    },
+    {
+      "id": "bld_medium_shipyard",
+      "name": "中型巡洋舰船坞",
+      "placement": "StationZone",
+      "buildTimeSec": 24.0,
+      "cost": { "metal": 650, "crystal": 220, "deuterium": 80 },
+      "unlockedByDefault": false,
+      "description": "扩建空间站船台，解锁各型号巡洋舰制造能力。"
+    },
+    {
+      "id": "bld_capital_shipyard",
+      "name": "超主力舰干船坞",
+      "placement": "StationZone",
+      "buildTimeSec": 45.0,
+      "cost": { "metal": 1800, "crystal": 700, "deuterium": 380 },
+      "unlockedByDefault": false,
+      "description": "巨型开放式船坞结构，解锁战列巡洋舰与航空母舰建造。"
+    },
+    {
+      "id": "bld_mining_platform",
+      "name": "自动采矿平台",
+      "placement": "AsteroidBelt",
+      "buildTimeSec": 18.0,
+      "cost": { "metal": 320, "crystal": 60, "deuterium": 20 },
+      "unlockedByDefault": false,
+      "description": "部署于矿带中央，直接提升采矿速率并提供局部曲率坐标点。"
+    },
+    {
+      "id": "bld_warp_outpost",
+      "name": "曲率前哨信标站",
+      "placement": "DeepSpace",
+      "buildTimeSec": 15.0,
+      "cost": { "metal": 260, "crystal": 90, "deuterium": 50 },
+      "unlockedByDefault": false,
+      "description": "在星系前线建立稳定曲率锚点，支持主力舰队秒速曲率增援。"
+    },
+    {
+      "id": "bld_starbase_hub",
+      "name": "恒星基地（星域枢纽）",
+      "placement": "StarOrbit",
+      "buildTimeSec": 35.0,
+      "cost": { "metal": 900, "crystal": 300, "deuterium": 160 },
+      "unlockedByDefault": false,
+      "description": "宣称整座恒星系主权并将其纳入己方星域版图，自带防卫武装。"
+    },
+    {
+      "id": "bld_planet_drydock",
+      "name": "行星前线干船坞",
+      "placement": "PlanetSlot",
+      "buildTimeSec": 25.0,
+      "cost": { "metal": 700, "crystal": 200, "deuterium": 120 },
+      "unlockedByDefault": false,
+      "description": "占领星球轨道槽位模块，允许远征舰队就近维修并补充护卫/驱逐舰。"
+    },
+    {
+      "id": "bld_planet_crystal_refinery",
+      "name": "晶体轨道萃取厂",
+      "placement": "PlanetSlot",
+      "buildTimeSec": 20.0,
+      "cost": { "metal": 450, "crystal": 120, "deuterium": 40 },
+      "unlockedByDefault": false,
+      "description": "持续向全局资源池稳定输送高纯度晶体。"
+    }
+  ]
+}

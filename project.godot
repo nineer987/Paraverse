@@ -1,0 +1,41 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="侧位宇宙"
+config/description="侧位宇宙 (Paraverse) — 3D 星际舰队战略与轻 4X 单机游戏：空间站建设、大星图曲率远征、多舰队前中后排协同会战与星域占领。"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.8", "C#", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+SimBridge="*res://src/Bridge/SimBridge.cs"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="Paraverse"
+
+[gui]
+
+theme/custom="res://assets/ui/scifi_theme.tres"
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+environment/defaults/default_clear_color=Color(0.015, 0.025, 0.055, 1)
